@@ -1,5 +1,5 @@
 ﻿using AdviceSlip.Api.Configuration;
-using AdviceSlip.Api.Services;
+using AdviceSlip.Lib.Services;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 

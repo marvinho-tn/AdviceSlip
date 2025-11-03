@@ -1,6 +1,6 @@
 using Refit;
 
-namespace AdviceSlip.Api.Services;
+namespace AdviceSlip.Lib.Services;
 
 public record LibretTranslateRequest(string Q, string Source, string Target);
 

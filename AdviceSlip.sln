@@ -1,6 +1,16 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdviceSlip.Api", "AdviceSlip.Api.csproj", "{B3DBB272-1B08-44F4-B5EE-B00D1C54A190}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{F54F9FDB-C416-4359-8AA4-1C7F3E9D4C98}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdviceSlip.Console", "AdviceSlip.Console\AdviceSlip.Console.csproj", "{B3DBB272-1B08-44F4-B5EE-B00D1C54A190}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdviceSlip.Lib", "AdviceSlip.Lib\AdviceSlip.Lib.csproj", "{577FF18F-4E84-412B-8A48-E66DA275EEAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdviceSlip.Api", "AdviceSlip.Api\AdviceSlip.Api.csproj", "{E5C4C6F9-9B22-4248-93BD-5F83FD5C3F14}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -12,5 +22,13 @@ Global
 		{B3DBB272-1B08-44F4-B5EE-B00D1C54A190}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B3DBB272-1B08-44F4-B5EE-B00D1C54A190}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B3DBB272-1B08-44F4-B5EE-B00D1C54A190}.Release|Any CPU.Build.0 = Release|Any CPU
+		{577FF18F-4E84-412B-8A48-E66DA275EEAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{577FF18F-4E84-412B-8A48-E66DA275EEAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{577FF18F-4E84-412B-8A48-E66DA275EEAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{577FF18F-4E84-412B-8A48-E66DA275EEAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5C4C6F9-9B22-4248-93BD-5F83FD5C3F14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5C4C6F9-9B22-4248-93BD-5F83FD5C3F14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5C4C6F9-9B22-4248-93BD-5F83FD5C3F14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5C4C6F9-9B22-4248-93BD-5F83FD5C3F14}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

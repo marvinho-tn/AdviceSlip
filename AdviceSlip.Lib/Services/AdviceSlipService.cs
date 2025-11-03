@@ -1,4 +1,4 @@
-namespace AdviceSlip.Api.Services;
+namespace AdviceSlip.Lib.Services;
 
 public interface IAdviceSlipService
 {
