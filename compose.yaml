@@ -1,0 +1,7 @@
+﻿services:
+  adviceslip.api:
+    image: adviceslip.api
+    build:
+      context: .
+      dockerfile: Dockerfile
+
